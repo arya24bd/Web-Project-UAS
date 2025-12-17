@@ -1,0 +1,136 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fredoka:wght@400;600;700&family=Quicksand:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 0 0% 99.5%;
+    --foreground: 280 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 280 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 280 25% 15%;
+
+    --primary: 330 100% 75%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 100% 75%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 85%;
+    --muted-foreground: 280 10% 40%;
+
+    --accent: 160 100% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 330 100% 75%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 280 25% 15%;
+
+    --sidebar-primary: 330 100% 75%;
+
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 160 100% 70%;
+
+    --sidebar-accent-foreground: 0 0% 100%;
+
+    --sidebar-border: 0 0% 90%;
+
+    --sidebar-ring: 330 100% 75%;
+  }
+
+  .dark {
+    --background: 280 20% 12%;
+    --foreground: 0 0% 98%;
+
+    --card: 280 20% 18%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 280 20% 18%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 330 100% 75%;
+    --primary-foreground: 280 20% 12%;
+
+    --secondary: 270 100% 70%;
+    --secondary-foreground: 280 20% 12%;
+
+    --muted: 280 10% 35%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 160 100% 65%;
+    --accent-foreground: 280 20% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 280 20% 12%;
+
+    --border: 280 10% 25%;
+    --input: 280 10% 22%;
+    --ring: 330 100% 75%;
+    --sidebar-background: 280 20% 12%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 330 100% 75%;
+    --sidebar-primary-foreground: 280 20% 12%;
+    --sidebar-accent: 160 100% 65%;
+    --sidebar-accent-foreground: 280 20% 12%;
+    --sidebar-border: 280 10% 25%;
+    --sidebar-ring: 330 100% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  html {
+    @apply overflow-x-hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar {
+    display: none;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
